@@ -23,17 +23,17 @@
   },
   "homepage": "https://github.com/gtt-project/redmine_print_templates#readme",
   "dependencies": {
-    "@pdfme/common": "4.0.2",
+    "@pdfme/common": "5.5.10",
     "@pdfme/generator": "4.0.2",
-    "@pdfme/schemas": "4.0.2",
+    "@pdfme/schemas": "5.5.10",
     "@pdfme/ui": "4.0.2",
     "@types/fontkit": "^2.0.7",
     "@types/uuid": "^10.0.0",
     "signature_pad": "^5.0.2",
     "ts-loader": "^9.5.1",
     "typescript": "^5.5.2",
-    "uuid": "^10.0.0",
-    "webpack": "^5.92.1",
+    "uuid": "^14.0.0",
+    "webpack": "^5.104.1",
     "webpack-cli": "^5.1.4"
   }
 }
